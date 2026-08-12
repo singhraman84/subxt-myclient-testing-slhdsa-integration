@@ -65,50 +65,50 @@ cargo build --release
 
 **Run the client: There are 12 variants, choose your varaint to sign the transaction:**
 
-- ** For SLH-DSA SHA2-128s:**
+- **For SLH-DSA SHA2-128s:**
 
 _cargo run --bin sha2128s_ 
 
-- ** For SLH-DSA SHA2-128f:**
+- **For SLH-DSA SHA2-128f:**
 
 _cargo run --bin sha2128f_ 
 
-- ** For SLH-DSA SHA2-192s:**
+- **For SLH-DSA SHA2-192s:**
 
 _cargo run --bin sha2192s_ 
 
-- ** For SLH-DSA SHA2-192f:**
+- **For SLH-DSA SHA2-192f:**
 
 _cargo run --bin sha2192f_ 
 
-- ** For SLH-DSA SHA2-256s:**
+- **For SLH-DSA SHA2-256s:**
 
 _cargo run --bin sha2256s_ 
 
-- ** For SLH-DSA SHA2-256f:**
+- **For SLH-DSA SHA2-256f:**
 
 _cargo run --bin sha2256f_ 
 
-- ** For SLH-DSA SHAKE-128s:**
+- **For SLH-DSA SHAKE-128s:**
 _cargo run --bin shake128s_ 
 
-- ** For SLH-DSA SHAKE-128f:**
+- **For SLH-DSA SHAKE-128f:**
 
 _cargo run --bin shake128f_ 
 
-- ** For SLH-DSA SHAKE-192s:**
+- **For SLH-DSA SHAKE-192s:**
 
 _cargo run --bin shake192s_ 
 
-- ** For SLH-DSA SHAKE-192f:**
+- **For SLH-DSA SHAKE-192f:**
 
 _cargo run --bin shake192f_ 
 
-- ** For SLH-DSA SHAKE-256s:**
+- **For SLH-DSA SHAKE-256s:**
 
 _cargo run --bin shake256s_ 
 
-- ** For SLH-DSA SHAKE-256f:**
+- **For SLH-DSA SHAKE-256f:**
 
 _cargo run --bin shake256f_ 
 
