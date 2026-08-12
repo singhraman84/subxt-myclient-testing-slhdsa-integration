@@ -7,7 +7,7 @@ Contact: Raman Singh, Raman.Singh@ieee.org or Raman.Singh@uws.ac.uk
 This repo is part of a four-component experiment. Component 1 is Polkadot-sdk-slh, which is a modular blockchain development framework for building scalable, interoperable, and customizable Web3 networks powered by Substrate and Polkadot. I have modified this framework to add the Falcon DSA. The second component is Polkadot-sdk-solochain-template. It is a starter template in the Polkadot SDK for building an independent, standalone blockchain (solochain) with customizable runtime logic, networking, and consensus features. I have added the Falcon 512 in the solochain template, which is available as a repo Polkadot-sdk-solochain-template-slhdsa (https://github.com/singhraman84/polkadot-sdk-solochain-template-slhdsa). The solochain template is used to run the Blockchain node using the modified Polkadot-sdk. 
 The third component is the Subxt library, which is a Rust library for interacting with Substrate- and Polkadot-based blockchains through type-safe APIs, enabling developers to query chain data and submit transactions programmatically. The signer of Falcon512 and Falcon1024 is added in addition to Dilithium, ecdsa and sr25519. The repo is available at (https://github.com/singhraman84/subxt-slhdsa). Finally, the fourth component is a custom client written to use the modified Subxt library and can interact with the node created by the modified solochain template. The custom subxt client can be found at (https://github.com/singhraman84/subxt-myclient-testing-slhdsa-integration). 
 
-Subxt-myclient-testing-slhdsa-integration --------------> Subxt-slhdsa -------------> polkadot-sdk-solochain-template-slh-dsa ------------> Polkadot-sdk-slhdsa (branch = main)
+subxt-myclient-testing-slhdsa-integration --------------> Subxt-slhdsa -------------> polkadot-sdk-solochain-template-slh-dsa ------------> Polkadot-sdk-slhdsa (branch = main)
 
 
 ## Experiment Summary and How to Run
@@ -43,7 +43,7 @@ Open a web browser and browse the website: https://polkadot.js.org/apps. Now con
 Clone the Subxt-myclient-testing-slhdsa-integration repo and run the commands. 
 
 - **Clone the repo:**
-git clone https://github.com/singhraman84/subxt-myclient--testing-slhdsa-integration
+git clone https://github.com/singhraman84/subxt-myclient-testing-slhdsa-integration
 
 Three files: solochain_metadata.scale, chain.rs and chain_readable.rs are running node-specific and should be replaced by newly created files for your specific running node.
 
