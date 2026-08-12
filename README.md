@@ -67,27 +67,27 @@ cargo build --release
 
 - **For SLH-DSA SHA2-128s:**
 
-_cargo run --bin sha2128s_ 
+_cargo run --bin sha128s_ 
 
 - **For SLH-DSA SHA2-128f:**
 
-_cargo run --bin sha2128f_ 
+_cargo run --bin sha128f_ 
 
 - **For SLH-DSA SHA2-192s:**
 
-_cargo run --bin sha2192s_ 
+_cargo run --bin sha192s_ 
 
 - **For SLH-DSA SHA2-192f:**
 
-_cargo run --bin sha2192f_ 
+_cargo run --bin sha192f_ 
 
 - **For SLH-DSA SHA2-256s:**
 
-_cargo run --bin sha2256s_ 
+_cargo run --bin sha256s_ 
 
 - **For SLH-DSA SHA2-256f:**
 
-_cargo run --bin sha2256f_ 
+_cargo run --bin sha256f_ 
 
 - **For SLH-DSA SHAKE-128s:**
 _cargo run --bin shake128s_ 
