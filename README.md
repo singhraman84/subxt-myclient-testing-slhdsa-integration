@@ -1,4 +1,4 @@
-# Subxt SLH-DSA Client (for benchmarking)
+# Subxt SLH-DSA Client (for integration testing by round-trip transaction)
 This is a small Rust client built using Subxt to interact with a Substrate-based chain. The main goal of this project is to test the transaction signing using SLH-DSA.
 
 Contact: Raman Singh, Raman.Singh@ieee.org or Raman.Singh@uws.ac.uk
