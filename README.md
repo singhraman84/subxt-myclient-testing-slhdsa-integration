@@ -67,53 +67,53 @@ cargo build --release
 
 - **For SLH-DSA SHA2-128s:**
 
-_cargo run --bin sha128s_ 
+_cargo run --release --bin sha128s_ 
 
 - **For SLH-DSA SHA2-128f:**
 
-_cargo run --bin sha128f_ 
+_cargo run --release --bin sha128f_ 
 
 - **For SLH-DSA SHA2-192s:**
 
-_cargo run --bin sha192s_ 
+_cargo run --release --bin sha192s_ 
 
 - **For SLH-DSA SHA2-192f:**
 
-_cargo run --bin sha192f_ 
+_cargo run --release --bin sha192f_ 
 
 - **For SLH-DSA SHA2-256s:**
 
-_cargo run --bin sha256s_ 
+_cargo run --release --bin sha256s_ 
 
 - **For SLH-DSA SHA2-256f:**
 
-_cargo run --bin sha256f_ 
+_cargo run --release --bin sha256f_ 
 
 - **For SLH-DSA SHAKE-128s:**
-_cargo run --bin shake128s_ 
+_cargo run --release --bin shake128s_ 
 
 - **For SLH-DSA SHAKE-128f:**
 
-_cargo run --bin shake128f_ 
+_cargo run --release --bin shake128f_ 
 
 - **For SLH-DSA SHAKE-192s:**
 
-_cargo run --bin shake192s_ 
+_cargo run --release --bin shake192s_ 
 
 - **For SLH-DSA SHAKE-192f:**
 
-_cargo run --bin shake192f_ 
+_cargo run --release --bin shake192f_ 
 
 - **For SLH-DSA SHAKE-256s:**
 
-_cargo run --bin shake256s_ 
+_cargo run --release --bin shake256s_ 
 
 - **For SLH-DSA SHAKE-256f:**
 
-_cargo run --bin shake256f_ 
+_cargo run --release --bin shake256f_ 
 
 
 This will use the modified subxt library (from my GitHub repo) and submit extrisnsics signed using sr25519, ecdsa, and all 12 variants of SLH-DSA and submit them to the running solochain. 
 
 **Step 4: Explore the blocks and transactions in a web browser**
-Again, visit the web browser that you configured in step 2. You should see the number of blocks generated, and on the right side, you will see a list of all transactions. Now, explore the transactions specifically transfer-related and note the account IDs which are associated with user accounts that used various variants of SLH-DSA. 
+Again, visit the web browser that you configured in step 2. You should see the number of blocks generated, and on the right side, you will see a list of all transactions. Now, explore the transactions, specifically transfer-related ones, and note the account IDs which are associated with user accounts that used various variants of SLH-DSA. 
